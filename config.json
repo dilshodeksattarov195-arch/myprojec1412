@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "tokencpdate",
+        "uuid": 5694596,
+        "checksum": "ongr1p"
+    },
+    "settings": {
+        "retries": 2,
+        "enabled": true,
+        "mode": "debug"
+    }
+}
